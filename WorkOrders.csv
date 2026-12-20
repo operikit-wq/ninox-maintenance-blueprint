@@ -1,0 +1,4 @@
+WorkOrderCode,PlanCode,AssignedTechnician,Status,PlannedDate,CompletedDate,Notes
+WO-001,MP-001,Demo Technician A,Planned,2027-01-15,,Fictional record
+WO-002,MP-002,Demo Technician B,Open,2027-01-20,,Fictional record
+WO-003,MP-003,Demo Technician A,Planned,2027-02-05,,Fictional record
